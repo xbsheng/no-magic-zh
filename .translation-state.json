@@ -1,0 +1,169 @@
+{
+  "files": {
+    "01-foundations/README.md": {
+      "source_hash": "a39257588ac8647f15cefa4da30685f77585ac6da8f696f1bef5b90cccf60b8b",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microbert.py": {
+      "source_hash": "ff3b47f7d15b0aad3d157ff0943741ab40b9cbe2c8efb802224a389f0c2a62d2",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microconv.py": {
+      "source_hash": "3955f376bdfcd4533a595a40882de83c902e3baf5cb3322f9a49b6388b1d0cf5",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microdiffusion.py": {
+      "source_hash": "04c9344ad73a1eb4bcc9bd262823fe60c2985d3a77b680f368981f09511f06b3",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microembedding.py": {
+      "source_hash": "77a41bf3393df678cde36c7a582efa800f4db8d549e8a5cfa2df4a27692be511",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microgan.py": {
+      "source_hash": "5cf18f16d1cb5c46dd64dac2ceb7d970d2d3724fb85212e776dd76744c0c71e5",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microgpt.py": {
+      "source_hash": "e81bbf02305256059565690ca160289d25da8d3d0ab302bbae0d029835822fcd",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microoptimizer.py": {
+      "source_hash": "4c15fe34b9bf49db8936750d529ece7aa7e905127e17e8ce4ae58926301c58b5",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microrag.py": {
+      "source_hash": "75a8d43fb6bf5be5f718627eb78d1546ad88096620285feb8f832bd8bbcddf0f",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/micrornn.py": {
+      "source_hash": "c9dbac38edf879bbac469c5e0be67c03fbb2d6bed19a62c4fc36518005ee09a3",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microtokenizer.py": {
+      "source_hash": "ecfe42d034fe707ba9cc53c32df5c15a75ae0903fa97990df5834a2a9e0d83b5",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "01-foundations/microvae.py": {
+      "source_hash": "0175e0359b6f41aec5c80684b1053d3173d7b4a89e2a3c0f10c357316ca4dc25",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/README.md": {
+      "source_hash": "7a7bb1cebf8f359877234479a30780a3fb68b6db0a262a9d31efa0e0db5fae47",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microbatchnorm.py": {
+      "source_hash": "ea3f2dabaddce3b182bfd60c6326086319b53dd7ef16f483f4f61fe253ac132d",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microdpo.py": {
+      "source_hash": "4c820fbb9ad5d2e33eedfb147531799df5b638727bd2343c804b8c7ffb2363d4",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microdropout.py": {
+      "source_hash": "2998ce47f1f90790028ecddfedf4d3f4a97d2cb34758131ae97e26f961b98720",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microgrpo.py": {
+      "source_hash": "08dd83e1ee4cb7a4a1717b3f07078286f4e27cd562d78e1082b2f3ee1db81c2e",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microlora.py": {
+      "source_hash": "ec56ac1d2e8180b394010925d3237304aaad823b80c9af07576e586a8db0b900",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/micromoe.py": {
+      "source_hash": "9cf46e183b12ba141a021b74717de79dfcde41eb9f1210d955c1350a2a51e1b1",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microppo.py": {
+      "source_hash": "6e4aef5748226054dab56821fed5a7b0e72ffb337f1e7ce42a9b326698926992",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microqlora.py": {
+      "source_hash": "fd37fa2384da796e35460806c1c2c21450013919deeb92a839d4447c9e136a48",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "02-alignment/microreinforce.py": {
+      "source_hash": "2879de41b20c501ca16b14ca7b1885bc085039d928c2e29f28e67a7dde7fb689",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/README.md": {
+      "source_hash": "0155be7df1dfd94dca7b5922e013639b93a44c4742fa32b23e18d688f7da62e1",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microattention.py": {
+      "source_hash": "960789c30980e9bb49165cd796dff43f46869d2a8d560343f7c60c66efb7a5b0",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microbeam.py": {
+      "source_hash": "ca1f0d6007600a82ff51c63ab808b7b367c6fee2c5f2fde671d79185e60e1b2d",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microcheckpoint.py": {
+      "source_hash": "8e74185980fcc91dfce65994cb269d755b7bfd87c6fa066753ab62aa6b641df2",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microflash.py": {
+      "source_hash": "dffe75ebae3c85aa50ee952198f6e28d84239c6841b3c36c03542114f266930c",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microkv.py": {
+      "source_hash": "20156e6714c4ebe89454fa78a013be52811895e1a87c96084de90c51af0e786a",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/micropaged.py": {
+      "source_hash": "b16176edd21cc9a9b9aec671e3aeb65922f9c9b32d4db5945a49b6c4ec0d8f8f",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microparallel.py": {
+      "source_hash": "3de35588b19b106cf7ab1929c8c9db9a925fded0bdb2682e10102e70f20ef8a4",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microquant.py": {
+      "source_hash": "d4d09e671bf41b0bdc881690866a68d995527779109898ddbfc3aedfbbe2091e",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microrope.py": {
+      "source_hash": "23530726167d64c9fb8fbb9a2b96073f97c2abeb8b4466b4437b2141e7b85a94",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    },
+    "03-systems/microssm.py": {
+      "source_hash": "03e673eedd6d502bf8dc0d8c46d05a26541818d452df20fae8ad54fbec45d833",
+      "translated_at": "2026-02-25T07:42:02Z",
+      "status": "done"
+    }
+  }
+}
