@@ -1,16 +1,16 @@
 # no-magic 中文版
 
-[no-magic](https://github.com/Mathews-Tom/no-magic) 项目的中文翻译版本。
+[no-magic](https://github.com/no-magic-ai/no-magic) 项目的中文翻译版本。
 
-原始项目包含 30 个单文件、零依赖的 Python 实现，涵盖了驱动现代 AI 的核心算法。每个脚本都是一个完整的、可运行的程序——从零开始训练模型并执行推理，无框架、无抽象、无隐藏复杂度。
+中文版目前包含固定在上游 a3e4793 的 30 个单文件 Python 示例。它们覆盖基础模型、对齐和推理系统，其中有训练与推理、机制演示和对照实验。
 
-本项目将所有注释、文档字符串和文档翻译为中文，代码逻辑保持不变。
+本项目提供中文注释、文档字符串和文档。2026-10-15 的上游快照已扩展到 54 个脚本，24 个新增示例见[中文导读与上游入口](upstream-reading.md)。
 
 ## 快速开始
 
 ```bash
 # 克隆项目（包含 upstream 子模块）
-git clone --recursive https://github.com/YOUR_USERNAME/no-magic-zh.git
+git clone --recursive https://github.com/xbsheng/no-magic-zh.git
 cd no-magic-zh
 
 # 运行任意脚本
@@ -128,5 +128,5 @@ python scripts/translate.py sync
 
 ## 致谢
 
-- 原始项目：[no-magic](https://github.com/Mathews-Tom/no-magic) by Mathews-Tom
-- 许可证：MIT
+- 原始项目：[no-magic](https://github.com/no-magic-ai/no-magic) by Mathews-Tom
+- 许可证：[MIT](LICENSE)
